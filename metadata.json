@@ -1,0 +1,6 @@
+{
+  "name": "Pattycom Cafe & Bakery",
+  "description": "A premium, modern landing page redesign for Pattycom Cafe & Bakery featuring artisanal coffee, Turkish tea, handcrafted desserts, and warm cozy ambiance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
